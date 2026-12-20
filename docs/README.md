@@ -8,5 +8,4 @@ TestFunctionParser is one of [Richèl Bilderbeek's testing tools](https://richel
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestFunctionParser)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
